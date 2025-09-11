@@ -33,5 +33,6 @@ disp.image(image)
 disp.show()
 
 time.sleep(0.25)
+
 disp.fill(0)
 disp.show()
