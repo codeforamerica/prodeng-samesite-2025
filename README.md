@@ -15,45 +15,60 @@ Take a moment to make sure you have all the parts before you get started. Constr
 
 # Software 1, on your laptop
 1. Download and install the [Raspberry Pi Imager](https://www.raspberrypi.com/software/).
-2. Insert the micro-sd memory card into the SD card adapter.
-3. Insert the SD card adapter into the SD card slot of your laptop
-4. Click `Allow` in the prompt so macos will mount the SD card.
-5. Run the Raspberry Pi Imager.
-6. Ok here's where it can get a little tricky. You'll need to select the correct device, operating system, an storage. And then add a few OS customizations...
+1. Insert the micro-sd memory card into the SD card adapter.
+<br>![](images/000.jpeg)
+1. Insert the SD card adapter into the SD card slot of your laptop
+1. Click `Allow` in the prompt so macos will mount the SD card.
+<br>![](images/001.png)
+1. Run the Raspberry Pi Imager.
+1. Ok here's where it can get a little tricky. You'll need to select the correct device, operating system, an storage. And then apply a few OS customizations...
    1. for **Device** choose **Raspberry Pi Zero 2 W**
    2. for **OS** choose _Raspberry Pi OS (other)_ then **Raspberry Pi OS Lite (64-bit)**
    3. for **Storage** choose **Apple SDXC Reader Media**
-7. Imager should look like this:
-8. Click _Next_
-9. In the subsequent modal, click **EDIT SETTINGS**
-10. Starting with the _General_ tab...
+1. Imager should look like this:
+<br>![](images/003.png)
+1. Click _Next_
+1.  In the subsequent modal, click **EDIT SETTINGS**
+1.  Starting with the _General_ tab...
     1.  Check `Set Hostname` and give your tiny Pi a **Unique, Distinct** hostname. It'll cause all kinds of network problems if the names collide. Pro tip though... make it easy to type.
     2.  Check `Set username and password` and provide an easy to remember, easy to type combo. You'll be typing them a lot.
     3.  Check `Configure wireless LAN` and provide the network SSID and Password: TBD
-11. Click into the _Services_ tab and check `Enable SSH`. You can provide public-key auth if you want, but I'm gonna be lazy and just use password authentication.
-12. Click **SAVE** at the bottom of the screen.
-13. You should see the same modal as before. This time, click **YES**
-14. Which will give you YET ANOTHER MODAL. 🙃 Click **YES** again.
-15. You'll probably have to explicitly allow the Imager to write to the SD card. Click allow, give it your password, whatevs else it wants. Except blood. Never give a computer your blood.
-16. Imaging shouldn't take long. This is a good moment to freshen up your drink or grab some snackies.
-17. Oh heck it worked. You can quit the imager, and remove the SD card. Set it aside for a moment because now it's...
+<br>![](images/004.png)
+1.  Click into the _Services_ tab and check `Enable SSH`. You can provide public-key auth if you want, but I'm gonna be lazy and just use password authentication.
+<br>![](images/005.png)
+1.  Click **SAVE** at the bottom of the screen.
+1.  You should see the same modal as before. This time, click **YES**
+1.  Which will give you YET ANOTHER MODAL. 🙃 Click **YES** again.
+1.  You'll probably have to explicitly allow the Imager to write to the SD card. Click allow, give it your password, whatevs else it wants. Except blood. Never give a computer your blood.
+1.  Imaging shouldn't take long. This is a good moment to freshen up your drink or grab some snackies.
+<br>![](images/006.png)
+1.  Oh heck it worked. You can quit the imager, and remove the SD card. Set it aside for a moment because now it's...
+<br>![](images/007.png)
 
 # Time for the fun part -- Assembling the hardware!
 1. TBA
 
 # Software 2: sudo electric boogaloo
 1. Ok, the first boot of your tiny computer takes a minute or so. Subsequent boots are faster, but just be patient with this first one. _Eventually_, you should be able to see your lil' guy on the network with a basic ping like `ping taco.local`
+<br>![](images/020.png)
 2. Once you can ping, it's time to connect for realsies. Start a `ssh` session on your device with `ssh <user>@<host>.local`; provide your password and you should be in.
+<br>![](images/021.png)
 3. Let's start by enabling I2C support on the pi. That's what will let us interact with the OLED bonnet.
    1. From your ssh session, run `sudo raspi-config`
    2. Use your arrow keys to navigate to **Interface Options** and press enter.
+   <br>![](images/022.png)
    3. Next, arrow key to **I5 I2C** and press enter.
+   <br>![](images/023.png)
    4. Would we like to enable I2C? Yes! Yes we would.
+   <br>![](images/024.png)
    5. Cool.
+   <br>![](images/025.png)
    6. That's all we need to do here, so right-arrow to **Finish** and press enter.
+   <br>![](images/026.png)
 4. (optional -- if we're pressed for time skip to the next step) Now let's install OS updates with `apt`:
    1. start with `sudo apt-get update`
    2. follow up with `sudo apt-get upgrade`
+   <br>![](images/027.png)
    3. Now your operating system is fully up to date. Look at you, being all prepared. This will take a few minutes. I don't know if you really _need_ more coffee, buuuuut if you _want_ more coffee...
    4. If prompted for a choice about keeping or replacing a config or ini file, opt to keep it, which is usually the default choice.
 5. Install yourself a python package manager with `sudo apt-get install python3-pip`.
@@ -64,6 +79,7 @@ Take a moment to make sure you have all the parts before you get started. Constr
 At this point you should be ready to run any of the code in the `examples` directory. The easiest way to do that is to copy the whole dang folder to the pi:
 1. First, still in your ssh session on the pi, create a directory for the code samples: `mkdir ~/code`
 2. Then open another tab/window/terminal session on your laptop and copy the sample code to the directory you just made. FWIW, I'm assuming your working directory is the root of this repo. If not, navigate there first. Then run `scp -r ./examples <user>@<host>.local:~/code`
+  <br>![](images/028.png)
 3. Now you can run the examples! In your ssh session on the pi, navigate to `~/code` and try out the samples:
    - `python hello_world.py` -- a simple test to ensure you have the necessary deps and your hardware is setup correctly
    - `python crawl.py` -- make it move
