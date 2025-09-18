@@ -97,11 +97,10 @@ Everything is designed to snap together. Please be gentle though; these parts ar
    - You'll notice I don't give a damn about system packages. You're not the boss of me, tiny computer. Maybe that's not for you. Maybe you want to take the time to create a venv (virtual environment) for your little snake friends. That's ok if you do, but it's not covered in this guide.
 
 ## And that's it
-At this point you should be ready to run any of the code in the `examples` directory. The easiest way to do that is to copy the whole dang folder to the pi:
-1. First, still in your ssh session on the pi, create a directory for the code samples: `mkdir ~/code`
-2. Then open another tab/window/terminal session on your laptop and copy the sample code to the directory you just made. FWIW, I'm assuming your working directory is the root of this repo. If not, navigate there first. Then run `scp -r ./examples <user>@<host>.local:~/code`
+At this point you should be ready to run any of the code in the `examples` directory. The easiest way to do that is to copy the whole dang folder to the Pi.
+1. Open another tab/window/terminal session on your laptop and copy the sample code to the Pi. FWIW, I'm assuming your working directory is the root of this repo. If not, navigate there first. Then run `scp -r ./examples <user>@<host>.local:~/`
   <br>![](images/028.png)
-3. Now you can run the examples! In your ssh session on the pi, navigate to `~/code` and try out the samples:
+1. Now you can run the examples! In your ssh session on the Pi, navigate to `~/examples` and try out the samples:
    - `python hello_world.py` -- a simple test to ensure you have the necessary deps and your hardware is setup correctly
    - `python crawl.py` -- make it move
    - `python stats.py` -- an example of how to reach out to other processes to make a wee system reporter
