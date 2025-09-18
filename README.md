@@ -46,7 +46,28 @@ Take a moment to make sure you have all the parts before you get started. Constr
 <br>![](images/007.png)
 
 # Time for the fun part -- Assembling the hardware!
-1. TBA
+Everything is designed to snap together. Please be gentle though; these parts are touch but not indestructible (and I didn't bring any extras). If you're not sure how something fits together, please put a hand up to get some help.
+1. Start with the black plastic case. Separate the transparent lid from the black body of the case, then pop out the pin head cover from the transparent lid. Like this:
+<br>![](images/011.jpeg)
+1. Next, unbox your Raspberry Pi and line it up with the black plastic case like in the photo. Note the cutouts for all the ports:
+<br>![](images/012.jpeg)
+1. Lightly place your Pi into the case so that plastic pegs line up with the mounting holes on the Pi. Press down on the corners of the Pi gently to seat it into the case.
+<br>![](images/013.jpeg)
+1. Next, pop the transparent lid onto the case, ensuring the GPIO pins are poking through the plastic top.
+<br>![](images/014.jpeg)
+<br>![](images/014a.jpeg)
+1. Extract the micro-sd card from the SD card adapter and gently insert it, label side up, into the micro-sd slot on the Pi.
+<br>![](images/015.jpeg)
+<br>![](images/015a.jpeg)
+1. Carefully position the tiny screen onto the GPIO pins such that the screen is covering most of the Pi. The pins bend easily (you can see I bent a couple in the photos below), so be careful when seating the screen. Take a moment to ensure you've got all the pins slotted before attempting to fully seat the bonnet.
+<br>![](images/016.jpeg)
+<br>![](images/016a.jpeg)
+1. Press carefully but firmly around the edges of the screen to seat into the pins fully. Go slow. **Note: There will still be a tiny bit of pins visible once the screen is seated. Don't force it further.**
+<br>![](images/017.jpeg)
+<br>![](images/017a.jpeg)
+1. Plug the micro-usb side of the included (very short) usb cable into the right-most (when facing you) usb port on the Pi. Plus the usb-c side of the cable into your laptop (or phone charger or whatever). When connected to power, a green LED on the Pi should light up. If it doesn't take a minute to review these steps and ensure each piece is seated firmly. If you're still LED-less, put a hand up for some help.
+<br>![](images/018.jpeg)
+<br>![](images/018a.jpeg)
 
 # Software 2: sudo electric boogaloo
 1. Ok, the first boot of your tiny computer takes a minute or so. Subsequent boots are faster, but just be patient with this first one. _Eventually_, you should be able to see your lil' guy on the network with a basic ping like `ping taco.local`
