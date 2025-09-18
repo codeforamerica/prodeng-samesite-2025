@@ -21,7 +21,7 @@ Take a moment to make sure you have all the parts before you get started. Constr
 1. Click `Allow` in the prompt so macos will mount the SD card.
 <br>![](images/001.png)
 1. Run the Raspberry Pi Imager.
-1. Ok here's where it can get a little tricky. You'll need to select the correct device, operating system, an storage. And then apply a few OS customizations...
+1. Ok here's where it can get a little tricky. You'll need to select the correct device, operating system, and storage. And then apply a few OS customizations...
    1. for **Device** choose **Raspberry Pi Zero 2 W**
    2. for **OS** choose _Raspberry Pi OS (other)_ then **Raspberry Pi OS Lite (64-bit)**
    3. for **Storage** choose **Apple SDXC Reader Media**
