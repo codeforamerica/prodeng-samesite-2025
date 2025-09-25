@@ -109,6 +109,23 @@ At this point you should be ready to run any of the code in the `examples` direc
 # Appendix
 
 ## Remote dev ergonomics
+Getting code to your little Pi is easy enough, but it can get a bit tedious if you're doing a bunch of wee little changes and wanting to run them on the device. Fortunately, you've got some options. Here's two:
+
+### Work directly on the Pi
+Brush off those `vim` or `nano` skills and write code directly on the device over your ssh session. I've also heard good things about [`micro`](https://micro-editor.github.io/).
+
+### Mount a directory from your Pi onto your Mac.
+This is slightly more involved, but with a bit of `brew` magic, you can mount a directory from your Pi directly onto your Mac, then interact with it like any other directory (more or less; it ain't perfect), including using your favorite editor to write and save code right onto the Pi. Here's the tl;dr version of doing that:
+1. On your Pi, make a directory for your code: `mkdir ~/code`
+2. On your Mac, install a few packages with `brew`:
+  - `brew tap macos-fuse-t/homebrew-cask`
+  - `brew install fuse-t fuse-t-sshfs`
+3. On your Mac, make a directory to use as a local mount point: `mkdir ~/picode`
+4. Mount the Pi's directory: `sshfs jey@taco.local:/home/jey/code ~/picode`
+5. Go there: `cd ~/picode`
+6. yay
+
+Now, your Mac should be able to see and interact with that directory and the files it contains for as long as your Pi is on the network.
 
 ## Handy links
 - https://github.com/chubin/wttr.in#one-line-output
