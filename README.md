@@ -46,7 +46,7 @@ Take a moment to make sure you have all the parts before you get started. Constr
 <br>![](images/007.png)
 
 # Time for the fun part -- Assembling the hardware!
-Everything is designed to snap together. Please be gentle though; these parts are touch but not indestructible (and I didn't bring any extras). If you're not sure how something fits together, please put a hand up to get some help.
+Everything is designed to snap together. Please be gentle though; these parts are tough but not indestructible (and I didn't bring any extras). If you're not sure how something fits together, please put a hand up to get some help.
 1. Start with the black plastic case. Separate the transparent lid from the black body of the case, then pop out the pin head cover from the transparent lid. Like this:
 <br>![](images/011.jpeg)
 1. Next, unbox your Raspberry Pi and line it up with the black plastic case like in the photo. Note the cutouts for all the ports:
