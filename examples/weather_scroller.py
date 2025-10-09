@@ -1,4 +1,5 @@
 # Written by Marc / chatGPT
+# Sign up for a free API key https://www.weatherapi.com/
 
 import time
 import requests
@@ -28,7 +29,7 @@ font = ImageFont.truetype("DejaVuSansMono.ttf", font_size)
 # -------------------------------
 # Weather config
 # -------------------------------
-API_KEY = "32e4a81a799c4793aaa204117250910"
+API_KEY = "YOUR API KEY HERE" # Sign up for a free API key https://www.weatherapi.com/
 FETCH_INTERVAL = 5 * 60  # fetch fresh data every 5 minutes
 LOCATIONS = ["Austin,TX,US", "Hyde Park,NY,US", "Milan,IT"]
 SCROLL_SPEED = 0.1       # smaller = slower scroll
