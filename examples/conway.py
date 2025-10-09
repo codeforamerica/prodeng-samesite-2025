@@ -67,5 +67,3 @@ while True:
     # Compute next generation
     grid = next_generation(grid)
 
-    # Delay for visibility (tweak as needed)
-    time.sleep(0.1)
