@@ -86,14 +86,15 @@ Everything is designed to snap together. Please be gentle though; these parts ar
    <br>![](images/025.png)
    6. That's all we need to do here, so right-arrow to **Finish** and press enter.
    <br>![](images/026.png)
-4. (optional -- if we're pressed for time skip to the next step) Now let's install OS updates with `apt`:
+4. (optional but recommended -- if we're pressed for time skip to the next step) Now let's install OS updates with `apt`:
    1. start with `sudo apt-get update`
    2. follow up with `sudo apt-get upgrade`
    <br>![](images/027.png)
    3. Now your operating system is fully up to date. Look at you, being all prepared. This will take a few minutes. I don't know if you really _need_ more coffee, buuuuut if you _want_ more coffee...
    4. If prompted for a choice about keeping or replacing a config or ini file, opt to keep it, which is usually the default choice.
 5. Install yourself a python package manager with `sudo apt-get install python3-pip`.
-6. Next, you'll need to install a couple of python package/dependency to interface with the OLED bonnet. Install with `sudo pip3 install adafruit-circuitpython-ssd1305 Pillow --break-system-packages`. 
+6. In one of my three test builds, some core fonts were missing. Let's not take a chance. Ensure they're available by running `sudo apt install fonts-dejavu-core`.
+7. Next, you'll need to install a couple of python package/dependency to interface with the OLED bonnet. Install with `sudo pip3 install adafruit-circuitpython-ssd1305 Pillow --break-system-packages`. 
    - You'll notice I don't give a damn about system packages. You're not the boss of me, tiny computer. Maybe that's not for you. Maybe you want to take the time to create a venv (virtual environment) for your little snake friends. That's ok if you do, but it's not covered in this guide.
 
 ## And that's it
